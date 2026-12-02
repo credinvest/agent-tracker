@@ -1,7 +1,7 @@
 # Org execution rules
 
-<!-- BEGIN:org-rules src=98d34da -->
-Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.digest.md) at 98d34da by its org-rules-sync workflow. Don't edit this block: change the rules in plan-and-design-repo, and the next sync PR updates it here. Every R-NNN is explained at https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.md#r-nnn (lower-case id). This repo's own rules in AGENTS.md, if any, win where they are stricter.
+<!-- BEGIN:org-rules src=d800eef -->
+Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.digest.md) at d800eef by its org-rules-sync workflow. Don't edit this block: change the rules in plan-and-design-repo, and the next sync PR updates it here. Every R-NNN is explained at https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.md#r-nnn (lower-case id). This repo's own rules in AGENTS.md, if any, win where they are stricter.
 
 - R-001 Concurrent-by-default execution
 - R-002 Default: parallelise independent work
@@ -177,4 +177,5 @@ Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](h
 - R-186 Agents buy capacity only inside the owner's standing envelope
 - R-187 No local-only work
 - R-188 Set `project` explicitly on every sub-issue you create
+- R-189 Usage is never evidence of value; caveat every usage number
 <!-- END:org-rules -->
