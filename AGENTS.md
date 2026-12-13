@@ -4,10 +4,10 @@ Agent Tracker: a Next.js dashboard (`app/`, API under `app/api/`) fed by the Pyt
 
 - Before you plan, commit, open or merge a PR, or deploy, read docs/agents/org-execution-rules.md (org-wide R-NNN rules, synced from plan-and-design-repo).
 
-<!-- BEGIN:org-rules src=660685c -->
+<!-- BEGIN:org-rules src=25ad1bf -->
 ## Org execution rules
 
-Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.digest.md) at 660685c by its org-rules-sync workflow. Don't edit this block: change the rules in plan-and-design-repo, and the next sync PR updates it here. Every R-NNN is explained at https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.md#r-nnn (lower-case id). This repo's own rules above win where they are stricter.
+Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.digest.md) at 25ad1bf by its org-rules-sync workflow. Don't edit this block: change the rules in plan-and-design-repo, and the next sync PR updates it here. Every R-NNN is explained at https://github.com/credinvest/plan-and-design-repo/blob/main/docs/agents/agent-execution-rules.md#r-nnn (lower-case id). This repo's own rules above win where they are stricter.
 
 - R-001 Concurrent-by-default execution (+002,006)
 - R-078 Assigned tickets go to fan-out
@@ -46,7 +46,6 @@ Synced from plan-and-design-repo [docs/agents/agent-execution-rules.digest.md](h
 - R-097 Ship platform capabilities natively
 - R-098 Check PR state before pushing
 - R-099 Verify every pod and rollout status
-- R-100 Set data-pulling plan targets
 - R-101 Run plan human gates yourself
 - R-102 Decide architecture by target state
 - R-103 Answer open questions by digging
